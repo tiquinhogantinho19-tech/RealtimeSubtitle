@@ -1,0 +1,6 @@
+sherpa-onnx>=1.10.0
+numpy>=1.26.0
+PyAudioWPatch>=0.2.12.6
+SoundCard>=0.4.3
+PySide6-Essentials>=6.7.0
+pyinstaller>=6.10.0

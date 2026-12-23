@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# PyInstaller build outputs
+build/
+dist/
+*.spec
+
+# Large offline speech models (run tools/download_models.ps1 to fetch)
+models/*.onnx
+models/*.tar.bz2
+models/*.zip
+models/*/
+!models/README.md
+
+# Runtime subtitle logs
+字幕记录/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
